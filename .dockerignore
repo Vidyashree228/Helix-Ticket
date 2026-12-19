@@ -1,0 +1,15 @@
+.git
+.github
+.venv
+pycache
+.pyc
+.env
+.env.
+.pem
+.key
+local-secrets/
+evidence*
+infra/
+scripts/
+README.md
+ 
